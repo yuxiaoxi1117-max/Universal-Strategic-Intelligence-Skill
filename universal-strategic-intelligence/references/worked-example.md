@@ -1,16 +1,16 @@
-# 脱敏示例：审批中受控编辑一个字段
+# Worked example (anonymized): controlled field editing during approval
 
-**用户目标**：在采购申请审批环节，让审批人能直接修改总账科目，避免"退回—重填"来回。
+**User goal**: During purchase-requisition approval, let the approver edit the G/L account directly, avoiding the "reject — refill" round trip.
 
-**运行轨迹（摘要）**
-1. 复述目标与问题，声明"还不知道的"（单据类型、审批机制、管控方式），不执行。
-2. 一次一问，依次确认：业务对象 → 审批机制 → 改后是否重启流程 → 谁能改、范围 → 允许的扩展方式 → 可改字段范围 → 新值合法性标准 → 留痕方式 → 审批人使用的界面。
-3. 用专业语言重写需求，并把目标放大为"可配置的审批中受控编辑框架（按步骤×角色×字段）"，用户确认。
-4. 做深：列出三个未验证假设（标准行为是否重置流程、标准接口是否允许更新、界面能否加入口），先检索官方资料，再设计沙箱验证。
-5. 被实测推翻：用户试用标准编辑应用，发现"入口深、可改字段太多"。明确作废"直接用标准编辑应用"的设想，改为"服务端强制只允许改一个字段"。
-6. 用户纠正界面事实后，作废基于错误前提的判断，改问"点击编辑后实际打开哪个应用"，用客观信息（应用 ID）收敛。
+**Run trace (summary)**
+1. Restated the goal and problem, declared the unknowns (document type, approval mechanism, control approach), did not execute.
+2. One question at a time, confirming in sequence: business object → approval mechanism → whether editing restarts the workflow → who may edit and within what scope → allowed extension approach → editable field range → validity criteria for new values → audit trail → the approver's UI.
+3. Rewrote the requirement in professional language and amplified the goal into "a configurable controlled-editing framework during approval (by step × role × field)"; the user confirmed.
+4. Went deeper: listed three unverified assumptions (whether standard behavior resets the workflow, whether standard interfaces allow the update, whether the UI can host an entry point), retrieved official material first, then designed sandbox verification.
+5. Overturned by testing: the user tried the standard edit app and found "entry point too deep, too many editable fields". Explicitly voided the "use the standard edit app" idea and switched to "server-side enforcement allowing exactly one field".
+6. After the user corrected a UI fact, voided the judgment built on the wrong premise and asked "which app actually opens when you click edit", converging on objective information (the app ID).
 
-**要点**
-- 每轮只一个问题；每个回答先入"已确认清单"。
-- 不确定的产品行为不当事实，列入待验证，并给出验证步骤。
-- 用户实测优先于文档推断。
+**Key points**
+- One question per round; every answer enters the confirmed list first.
+- Uncertain product behavior is never stated as fact; it goes to the to-verify list with verification steps.
+- The user's live test outranks documentation-based inference.

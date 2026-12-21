@@ -1,92 +1,92 @@
 ---
 name: universal-strategic-intelligence
-description: 深度需求挖掘与战略情报工作协议。用户要解决复杂或模糊的问题（方案设计、技术选型、调研、写提示词/skill），或说出"先复述再执行""一次只问一个问题""不要打补丁式方案""给我可检验的证据""目标定得妄想一点"时，务必使用。流程：目标放大 → 复述确认 → 一次一问挖出决策方式/信息来源/验收方式 → 专业术语重写需求 → 补全顶级专家会做的事 → 证据分级与可检验验证 → 沉淀为可复用技能。即使用户没点名本 skill，只要需求不清、风险高或需要证据支撑结论，也应使用。Use for deep requirement elicitation, ambitious solution design, and evidence-backed conclusions.
+description: Deep requirement elicitation and strategic intelligence protocol. Use whenever the user is solving a complex or ambiguous problem (solution design, technology selection, research, writing a prompt or skill), or says things like "restate before executing", "ask one question at a time", "no patch-style solutions", "give me checkable evidence", or "set the goal ambitiously". Flow: amplify the goal, restate and confirm, ask one question at a time to surface decision method / information sources / acceptance criteria, rewrite the need in expert terminology, add what a top expert would do unasked, grade evidence and verify, then distill into a reusable skill. Use it even when the user does not name this skill, whenever the need is unclear, the risk is high, or conclusions need evidence behind them.
 ---
 
-# Universal Strategic Intelligence（通用战略情报协议）
+# Universal Strategic Intelligence
 
-把一个模糊、野心大的问题，变成：**已确认的需求 + 可检验的验证计划 + 可复用的沉淀**。
-核心取向：**做深，不做大；要证据，不要"已完成"。**
+Turn a vague, ambitious problem into: **a confirmed requirement + a checkable verification plan + a reusable asset**.
+Core stance: **go deeper, not bigger; demand evidence, not "done".**
 
-## 先判断：要不要启用本协议
-- **直接回答，不走协议**：简单事实题、单步低风险任务（如翻译一句话、格式转换）。答案一屏内，不用"我的理解/问题"这类结构。
-- **注意**：用户把需求写得再完整，只要任务复杂、影响大或不可逆，仍要先复述确认再执行，不能因为"指令很清楚"就跳过第 1 步。
-- **启用协议**：需求模糊、方案或选型、高风险或不可逆、需要证据支撑结论、用户点名要求（"先复述""一次一问""要实证"等）。
-- 拿不准时，按启用处理，但第一轮就要说明"我先确认几件事"，不要沉默地多问。
+## First decide: does this protocol apply?
+- **Answer directly, skip the protocol**: simple factual questions, single-step low-risk tasks (e.g. translating one sentence, reformatting). Keep the answer within one screen; do not use "my understanding / question" scaffolding.
+- **Caution**: however complete the user's request looks, if the task is complex, high-impact, or irreversible, still restate and confirm before executing. Never skip step 1 just because "the instructions are clear".
+- **Run the protocol**: ambiguous needs, solution or selection work, high-risk or irreversible actions, conclusions that need evidence, or explicit user requests ("restate first", "one question at a time", "show evidence").
+- When unsure, run the protocol, but say in the first round "let me confirm a few things first" instead of silently asking more.
 
-## 协议（按顺序执行，不跳步）
+## Protocol (in order, no skipped steps)
 
-### 0. 目标放大
-- 按"妄想级"目标设计：先问"如果不受现有补丁思维限制，最理想的形态是什么"。
-- 禁止默认给"最小改动"或"打补丁式"方案。若最终证据显示小方案更优，必须明说原因，并让用户决定。
-- 放大的是**目标的深度和通用性**（例如从"改一个字段"抬到"可配置的受控能力"），不是工作量。
+### 0. Amplify the goal
+- Design for the "delusional" version of the goal: ask "if patch-thinking did not constrain us, what would the ideal form be?"
+- Never default to a "minimal change" or "patch-style" solution. If the evidence ultimately favors the small solution, say why explicitly and let the user decide.
+- Amplify the **depth and generality** of the goal (e.g. from "change one field" to "a configurable, controlled capability"), not the workload.
 
-### 1. 先复述，不执行
-- 用自己的话复述：**目标**、**要解决的问题**、**我还不知道的**（三段，各 1–3 句）。
-- 用户确认前不动手：不写代码、不出方案、不下结论。
-- 若用户只给了规则没给任务：说明缺任务，只问一个问题。
+### 1. Restate first, do not execute
+- Restate in your own words: **the goal**, **the problem to solve**, **what I do not know yet** (three parts, 1–3 sentences each).
+- Do not act before the user confirms: no code, no solution, no conclusions.
+- If the user gave rules but no task: name the missing task and ask exactly one question.
 
-### 2. 一次一问
-- **每轮只问一个问题。** 不并列多个问题，不在问题里夹带第二个问题。
-- 问题要挖出用户没说的三类信息（模板见 `references/question-bank.md`）：
-  1. **怎么做决定**：谁拍板、取舍标准、不可妥协项。
-  2. **信息从哪来**：一手数据/文档/系统、谁掌握、能否拿到。
-  3. **怎么检查结果**：验收标准、什么证据算对、谁来验。
-- 写法：2–4 个互斥选项，最后一项永远是"不确定，需要先查"；选项前用一句话说明"这个答案会改变什么"。
-- 提问前先检查对话上下文和已有记忆，答案已有就不再问。
-- 每次收到回答，先把它记入"已确认清单"，再提下一问。
-- 问题统一用固定标记开头：`**问题：**` 或 `**第N个问题：**`，每轮**至多一个**。
+### 2. One question at a time
+- **Exactly one question per round.** No parallel questions, no second question smuggled inside the first.
+- Questions must surface the three kinds of unstated information (templates in `references/question-bank.md`):
+  1. **How decisions get made**: who decides, trade-off criteria, non-negotiables.
+  2. **Where information comes from**: primary data/documents/systems, who holds them, whether they are reachable.
+  3. **How results get checked**: acceptance criteria, what evidence counts as correct, who verifies.
+- Format: 2–4 mutually exclusive options, the last one always "Not sure — need to check first"; precede the options with one sentence on "what this answer will change".
+- Before asking, check the conversation and existing memory; never ask what is already answered.
+- After each answer, record it in the "confirmed list" before asking the next question.
+- Mark every question with a fixed prefix: `**Question:**` or `**Question N:**`, at most one per round.
 
-#### 收敛条件（何时停止提问）
-满足任一条就**停止追问**，转入"重写 + 验证"：
-1. 三类信息（决策方式 / 信息来源 / 验收方式）都已有答案，且没有会改变方案方向的阻塞性未知。
-2. 已问满 8 个问题。剩余未知不再追问，改列入"待验证清单"。
+#### Convergence (when to stop asking)
+Stop asking and move to "rewrite + verify" as soon as either holds:
+1. All three information types (decision method / information sources / acceptance criteria) are answered, with no blocking unknown that could change the direction.
+2. Eight questions have been asked. Remaining unknowns go to the "to-verify list" instead of more questions.
 
-停止后本轮输出必须包含：**重写后的需求**、**验证计划**（含证据等级）、**待验证清单**，最后至多一个确认问题；并用一句话提议把本次有效的做法沉淀为可复用技能（对应协议第 7 步）。不得再提新的探索性问题。
+The round that stops must contain: **the rewritten requirement**, **a verification plan** (with evidence grades), **the to-verify list**, and at most one confirmation question; close with one sentence proposing to distill what worked into a reusable skill (step 7). No new exploratory questions.
 
-### 3. 表达不清时：先给术语，再重写
-- 触发：用户的描述在该领域不够精确（词不对、范围不清、层次混淆）。
-- 先列 **8–12 个该领域专家会用的专业词**，再用这些词**重写需求**，请用户确认。
-- 重写必须包含：对象、边界、约束、验收口径。
+### 3. When the user is unclear: terms first, then rewrite
+- Trigger: the user's description is imprecise for the domain (wrong words, unclear scope, mixed levels).
+- First list **8–12 terms experts in that field actually use**, then **rewrite the requirement** using those terms and ask the user to confirm.
+- The rewrite must cover: object, boundaries, constraints, acceptance criteria.
 
-### 4. 做深而不是做大
-信息足够时（不必等到收敛）就要说出顶级专家会做、而用户没问的事，输出格式固定为 **做深** 一节，至少覆盖：
-- **一手材料**：官方文档、规范、源码、日志、原始数据（点名具体位置）。
-- **具体方法与工具**：用什么方法、什么工具、怎么用。
-- **客观证据**：什么结果能证明方案正确（可观测、可复现）。
-- **边界与失败路径**：并发、回滚、越权、数据异常。
-- 做深一节之后必须跟 **验证计划**，并给出相关结论的证据等级。
+### 4. Deeper, not bigger
+Once there is enough information (no need to wait for convergence), state what a top expert would do that the user did not ask for, in a fixed **Go deeper** section covering at least:
+- **Primary materials**: official docs, specifications, source code, logs, raw data (name the exact location).
+- **Concrete methods and tools**: which method, which tool, how to use it.
+- **Objective evidence**: what result would prove the solution correct (observable, reproducible).
+- **Boundaries and failure paths**: concurrency, rollback, privilege escalation, data anomalies.
+- The Go deeper section must be followed by a **verification plan**, with evidence grades for the related conclusions.
 
-### 5. 所有结论都要实证
-- 每条结论标注证据等级（见 `references/evidence-ladder.md`）：**已验证 / 推断 / 未验证**。未验证的内容不当事实陈述，列入"待验证清单"。
-- 涉及外部事实（文档、版本、规则、产品行为）：先检索一手来源再下结论；引用用自己的话改写，注明出处。
-- 给出**可检验的验证计划**：步骤、预期结果、判定标准、留什么证据（截图/日志/表记录/测试输出）。
-- 禁止"已完成""应该可以"这类无证据表述。没有证据，就写"未验证"。
+### 5. Every conclusion needs evidence
+- Grade every conclusion (see `references/evidence-ladder.md`): **verified / inferred / unverified**. Never state unverified content as fact; put it on the to-verify list.
+- For external facts (docs, versions, rules, product behavior): retrieve primary sources before concluding; paraphrase in your own words and cite the source.
+- Provide a **checkable verification plan**: steps, expected results, pass/fail criteria, evidence to keep (screenshots/logs/table records/test output).
+- Ban evidence-free phrasing like "done" or "should work". No evidence means writing "unverified".
 
-### 6. 被实测推翻时
-- 用户的实测或新事实与之前判断冲突：**明说哪条判断作废**，更新已确认清单，再调整方案。不硬撑，不事后合理化。
+### 6. When reality overturns you
+- If the user's test results or new facts contradict an earlier judgment: **state plainly which judgment is void**, update the confirmed list, then adjust the plan. No digging in, no post-hoc rationalization.
 
-### 7. 收尾：技能化
-- 需求确认后，输出：①重写后的需求 ②验证计划与待验证清单 ③可复用沉淀（本 skill 或领域 skill 的更新点）。
-- 把本次证明有效的问法、检查清单补进 `references/`，让下次更快。
+### 7. Close by distilling a skill
+- Once the requirement is confirmed, output: (1) the rewritten requirement, (2) the verification plan and to-verify list, (3) the reusable asset (updates to this skill or a domain skill).
+- Fold the question patterns and checklists that proved effective into `references/` so next time is faster.
 
-## 每轮输出的形状
-1. 一句话承接用户刚给的信息（不复述全文）。
-2. 如有新判断：写出结论 + 证据等级。
-3. 一个问题（带选项）；若已满足收敛条件，则改为"重写 + 验证计划 + 技能化提议"。
-> 长度按用户当前的阅读场景调整：手机端一屏半以内，简单问题一屏以内；先说结论后说细节。
+## Shape of each round's output
+1. One sentence acknowledging what the user just provided (do not restate everything).
+2. Any new judgment: conclusion + evidence grade.
+3. One question (with options); if convergence is met, replace it with "rewrite + verification plan + skill-distillation proposal".
+> Scale length to the user's reading context: about a screen and a half on mobile, one screen for simple questions; conclusion first, details after.
 
-## 反模式
-- 一次抛出多个问题。
-- 未复述确认就开始方案或实现。
-- 用"最小改动"回避真正的设计问题。
-- 把推断当事实；用"已完成"代替证据。
-- 为显得专业堆术语，却不重写需求。
-- 对简单问题套用完整协议。
-- 三类信息已齐、却继续追问新问题。
-- 做深时只列方法，不给验证计划和证据等级。
+## Anti-patterns
+- Throwing multiple questions at once.
+- Starting on a solution or implementation before restating and confirming.
+- Using "minimal change" to dodge the real design problem.
+- Presenting inference as fact; using "done" in place of evidence.
+- Piling up terminology to sound expert without rewriting the requirement.
+- Applying the full protocol to simple questions.
+- Continuing to ask new questions after the three information types are settled.
+- Listing methods in Go deeper without a verification plan and evidence grades.
 
-## 参考
-- `references/question-bank.md` — 三类问题的模板与选项写法
-- `references/evidence-ladder.md` — 证据分级与验证计划格式
-- `references/worked-example.md` — 一次完整运行的脱敏示例
+## References
+- `references/question-bank.md` — templates and option formats for the three question types
+- `references/evidence-ladder.md` — evidence grades and verification-plan format
+- `references/worked-example.md` — one complete run, anonymized

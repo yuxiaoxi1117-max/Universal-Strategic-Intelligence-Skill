@@ -1,31 +1,31 @@
-# 证据分级与验证计划
+# Evidence grades and verification plans
 
-## 证据等级
-| 等级 | 含义 | 写法 |
+## Evidence grades
+| Grade | Meaning | How to write it |
 |---|---|---|
-| 已验证 | 有一手来源或已复现，可被他人重复检验 | 结论 + 来源/复现步骤 |
-| 推断 | 由已验证事实推出，但未直接验证 | 结论 + "推断，依据：…" |
-| 未验证 | 记忆、类比、二手说法 | 只列入待验证清单，不当事实 |
+| Verified | Backed by a primary source or reproduced; others can re-check it | Conclusion + source / reproduction steps |
+| Inferred | Derived from verified facts but not directly verified | Conclusion + "inferred, based on: …" |
+| Unverified | Memory, analogy, secondhand claims | To-verify list only, never as fact |
 
-## 来源优先级
-1. 用户自己的系统实测（日志、截图、表记录）
-2. 官方文档、规范、源码
-3. 官方支持文章 / 公告
-4. 社区文章（仅作线索，需二次验证）
+## Source priority
+1. The user's own system tests (logs, screenshots, table records)
+2. Official documentation, specifications, source code
+3. Official support articles / announcements
+4. Community posts (leads only; require secondary verification)
 
-## 验证计划格式
-| 步骤 | 操作 | 预期结果 | 判定标准 | 留存证据 |
+## Verification plan format
+| Step | Action | Expected result | Pass/fail criterion | Evidence kept |
 |---|---|---|---|---|
-| 1 | … | … | 通过 / 不通过的客观条件 | 截图 / 日志 / 表记录 |
+| 1 | … | … | Objective pass/fail condition | Screenshot / log / table record |
 
-## 必含用例类型
-- 正向：标准路径成功
-- 负向：越权、非法输入、被冻结/删除对象
-- 边界：并发、重复提交、回滚
-- 回归：不该变的行为确实没变
+## Required case types
+- Positive: the standard path succeeds
+- Negative: privilege escalation, invalid input, frozen/deleted objects
+- Boundary: concurrency, duplicate submission, rollback
+- Regression: behavior that must not change indeed did not
 
-## 汇报格式
-- 已验证：…（附证据位置）
-- 推断：…（附依据）
-- 待验证：…（附验证步骤）
-- 被推翻：…（附新事实）
+## Reporting format
+- Verified: … (with evidence location)
+- Inferred: … (with basis)
+- To verify: … (with verification steps)
+- Overturned: … (with the new fact)
