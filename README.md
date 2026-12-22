@@ -2,6 +2,8 @@
 
 A deep requirement-elicitation and strategic-intelligence working protocol (Claude Skill): turn a vague, ambitious problem into "a confirmed requirement + a checkable verification plan + a reusable asset".
 
+> **Also available free on [Agensi](https://www.agensi.io/skills/universal-strategic-intelligence)** — install it in your agent via the Agensi MCP, no download needed. The source stays here on GitHub.
+
 ## Protocol
 1. Amplify the goal (no minimal-change / patch-style solutions)
 2. Restate the goal and problem first; do not execute before confirmation
