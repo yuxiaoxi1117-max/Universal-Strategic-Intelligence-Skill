@@ -1,6 +1,6 @@
 # Universal-Strategic-Intelligence-Skill
 
-A deep requirement-elicitation and strategic-intelligence working protocol (Claude Skill): turn a vague, ambitious problem into "a confirmed requirement + a checkable verification plan + a reusable asset".
+A deep requirement-elicitation and strategic-intelligence working protocol: turn a vague, ambitious problem into "a confirmed requirement + a checkable verification plan + a reusable asset".
 
 > **Also available free on [Agensi](https://www.agensi.io/skills/universal-strategic-intelligence)** — install it in your agent via the Agensi MCP, no download needed. The source stays here on GitHub.
 
@@ -16,10 +16,6 @@ A deep requirement-elicitation and strategic-intelligence working protocol (Clau
 ## Layout
 - `universal-strategic-intelligence/SKILL.md`: the skill itself
 - `universal-strategic-intelligence/references/`: question bank, evidence ladder, anonymized worked example
-
-## Install
-- Claude.ai: Settings -> Capabilities -> Skills -> upload `universal-strategic-intelligence.skill` (or a zip of the folder)
-- Claude Code: `cp -r universal-strategic-intelligence ~/.claude/skills/`
 
 ## Tests
 See `CHANGELOG.md` and `evals/` (`python evals/check.py iter3`).
